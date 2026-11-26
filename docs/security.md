@@ -21,6 +21,4 @@
 
 Development allows `http://localhost:3000` and `http://localhost:5173` for common React development servers. Allowed headers include `Authorization`, `Content-Type`, `Idempotency-Key`, and `X-Correlation-Id`; the correlation ID response header is exposed. There is no React frontend in this repository, so no concrete browser API client or frontend base URL can be verified.
 
-## Limitations
 
-The current API has no refresh-token, logout/revocation, password-reset, or rate-limiting endpoints. JWTs remain valid until expiry unless the account is disabled or the signing key changes. The development seed data is not production identity provisioning.
