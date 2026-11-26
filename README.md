@@ -104,12 +104,3 @@ $env:JWT_SECRET = "<JWT_SECRET from .env>"
 mvn -f backend\pom.xml spring-boot:run
 ```
 
-For architecture, lifecycle, correctness assumptions, and the exact concurrency assertion, see [architecture](docs/architecture.md), [concurrency design](docs/concurrency-design.md), [security](docs/security.md), and [load testing](docs/load-testing.md).
-
-## Stop services
-
-```powershell
-docker compose down
-```
-
-This keeps the PostgreSQL data volume. Do not add `--volumes` unless you intentionally want to permanently remove local database data.
