@@ -1,0 +1,23 @@
+# Local environment values
+.env
+.env.*
+!.env.example
+
+# Java / Maven
+**/target/
+*.class
+
+# Node / frontend tools (if a frontend is added)
+**/node_modules/
+**/dist/
+**/build/
+
+# IDE and OS files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
